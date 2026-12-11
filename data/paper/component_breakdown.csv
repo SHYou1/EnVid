@@ -1,0 +1,6 @@
+component,baseline_sec,envid_sec
+backbone_forwards,25.84,25.71
+token_sampling_head,70.0,0.42
+vae_decode,0.48,0.47
+text_encode,0.05,0.05
+total,96.54,26.83

@@ -1,0 +1,2 @@
+# Matplotlib emits trailing spaces inside multiline SVG path data.
+*.svg linguist-generated=true whitespace=-blank-at-eol

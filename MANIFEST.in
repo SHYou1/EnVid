@@ -1,0 +1,5 @@
+recursive-include analysis *.py *.md *.svg
+recursive-include benchmarks *.py *.md *.svg
+recursive-include evaluation *.py *.md
+recursive-include data/paper *.csv *.md
+include scripts/paper_table.py

@@ -1,0 +1,3 @@
+model,fvd,feature_extractor,resolution,seq_len,n_reference_clips
+baseline,1257.3393,cd-fvd/i3d (official I3D),256,16,512
+envid,524.8793,cd-fvd/i3d (official I3D),256,16,512

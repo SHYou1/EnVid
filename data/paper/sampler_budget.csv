@@ -1,0 +1,5 @@
+model,head_evals_per_reveal_step,fvd,divergence_percent,time_per_video_mean_sec
+baseline,10,3543,1.4,33.6
+baseline,25,1639,0.0,44.0
+baseline,100,1257,0.0,95.4
+envid,1,525,0.0,26.3

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envid-i2v"
+version = "0.1.0"
+description = "Posterior-aware energy scoring for autoregressive image-to-video generation"
+readme = "README.md"
+requires-python = ">=3.10"
+license-files = ["THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+dependencies = [
+    "torch>=2.6",
+    "filelock>=3",
+    "diffusers==0.39.0",
+    "transformers==4.57.3",
+    "accelerate>=1",
+    "numpy>=1.24",
+    "Pillow>=9.1",
+    "imageio[ffmpeg]>=2.35",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+plots = ["matplotlib>=3.6"]
+
+[project.scripts]
+envid-generate = "envid.generate:main"
+envid-train = "envid.train:main"
+
+[tool.setuptools]
+packages = ["envid"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
